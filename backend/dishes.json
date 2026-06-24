@@ -1,0 +1,38 @@
+[
+  {
+    "dishId": "dish-001",
+    "dishName": "Margherita Pizza",
+    "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80",
+    "isPublished": true
+  },
+  {
+    "dishId": "dish-002",
+    "dishName": "Paneer Tikka",
+    "imageUrl": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=900&q=80",
+    "isPublished": true
+  },
+  {
+    "dishId": "dish-003",
+    "dishName": "Creamy Pasta",
+    "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80",
+    "isPublished": false
+  },
+  {
+    "dishId": "dish-004",
+    "dishName": "Veggie Burger",
+    "imageUrl": "https://images.unsplash.com/photo-1520072959219-c595dc870360?auto=format&fit=crop&w=900&q=80",
+    "isPublished": true
+  },
+  {
+    "dishId": "dish-005",
+    "dishName": "Masala Dosa",
+    "imageUrl": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=900&q=80",
+    "isPublished": false
+  },
+  {
+    "dishId": "dish-006",
+    "dishName": "Berry Pancakes",
+    "imageUrl": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=900&q=80",
+    "isPublished": true
+  }
+]
